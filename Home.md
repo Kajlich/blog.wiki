@@ -16,4 +16,7 @@ In the next post - I'll share the resources I've accumulated over the past weeke
 
 Advise and/or questions welcome. Cheers!
 
+-AjK
+2017 August 21st
+
 Welcome to the blog wiki!
